@@ -1,0 +1,25 @@
+.addAppBox {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+.addAppBox input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.addAppBox button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  background: #4e54c8;
+  color: white;
+  cursor: pointer;
+}
+
+.addAppBox button:hover {
+  background: #3c41a6;
+}
