@@ -1,16 +1,56 @@
-# React + Vite
+# The Portal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The Portal is a web-based launcher inspired by operating system home screens like macOS. It allows users to organize and access their favorite websites in a visual, app-like interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* Add websites as apps using name, URL, and icon
+* Display apps as tiles on the home screen
+* Open apps in a new tab with a single click
+* Fixed dock at the bottom for quick access
+* App drawer (menu) overlay
+* Clean and modern UI with a customizable layout
 
-## React Compiler
+## How it Works
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application is built using React.
+User-added apps are stored in the app state and rendered dynamically using components.
 
-## Expanding the ESLint configuration
+* `App.jsx` manages all state (apps, overlays, UI control)
+* `AddApp.jsx` handles user input for adding apps
+* `AppTile.jsx` displays each app
+* Overlay system is used for popups (Add App, App Drawer)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Usage
+
+1. Click **Add App**
+2. Enter:
+
+   * App name
+   * Website URL
+   * Icon (optional)
+3. The app appears on the home screen
+4. Click the app to open it in a new tab
+
+## Tech Stack
+
+* React (functional components + hooks)
+* CSS for styling
+* Vite for development
+
+## Future Improvements
+
+* Drag and drop apps
+* Folder support
+* Dock pinning system
+* Dark/light mode toggle
+* Local storage persistence
+* AppStore: Where Websites will be already added, which the user can simply add to their Portal
+* Widget Support
+* Bookmarks Library: A visual Library to organise Bookmarks
+* A Chrome Extension, that lets Users add Websites on the Go.
+* 
+
+## Author
+
+Akash
